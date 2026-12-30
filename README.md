@@ -2,11 +2,12 @@
 
 A marble shooter set in an Egyptian water garden. Chains of glass marbles roll along winding stone paths towards a temple gate. Match three or more of a colour to clear them before they get there, and collect butterflies on the way.
 
-![A papyrus garden with a scarab gate](screenshots/papyrus-garden.jpg)
+![Main menu](screenshots/menu.jpg)
 
-| | | |
-|---|---|---|
-| ![A flower garden and temple at sunset](screenshots/sunset-temple.jpg) | ![A lotus pond with a golden scarab](screenshots/scarab-pond.jpg) | ![The butterfly book](screenshots/butterfly-book.jpg) |
+| | |
+|---|---|
+| ![A papyrus garden with a scarab gate](screenshots/papyrus-garden.jpg) | ![A flower garden and temple at sunset](screenshots/sunset-temple.jpg) |
+| ![A lotus pond with a golden scarab](screenshots/scarab-pond.jpg) | ![The butterfly book](screenshots/butterfly-book.jpg) |
 
 ## What's in the game
 
